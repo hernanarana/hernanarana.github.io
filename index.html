@@ -289,7 +289,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #f5
 <div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <h2 class="ls-h2" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 40px; margin: 0">Conversemos</h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6">Contame tu proyecto y te respondo con una propuesta.</p>
-<span style="font-size: 17px">Email: <a href="mailto:hola@lusanpro.com.ar" style="color: #ffffff">hola@lusanpro.com.ar</a></span>
+<span style="font-size: 17px">Email: <a href="mailto:hernan@lusanpro.com.ar" style="color: #ffffff">hernan@lusanpro.com.ar</a></span>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
 <a href="https://wa.me/5491135922392?text=Hola%20Hern%C3%A1n%2C%20vi%20tu%20portfolio%20de%20LuSan%20PRO%20y%20quiero%20consultarte%20por%20un%20proyecto." target="_blank" rel="noopener" class="ls-soc" style="color: #047857; background: #ffffff; border: 1px solid #ffffff; border-radius: 999px; padding: 10px 18px; text-decoration: none; font-weight: 700">WhatsApp</a>
 <a href="https://www.instagram.com/lusanpro/" target="_blank" rel="noopener" class="ls-soc" style="color: #ffffff; border: 1px solid #ffffff; border-radius: 999px; padding: 10px 18px; text-decoration: none; font-weight: 600">Instagram</a>
@@ -403,7 +403,7 @@ document.getElementById('contact-form').addEventListener('submit',e=>{
   fetch('https://formspree.io/f/mwlozevg',{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},
     body:JSON.stringify({nombre:v('nombre'),email:v('email'),mensaje:v('mensaje'),_subject:'Consulta desde el portfolio de LuSan PRO'})})
   .then(r=>{if(!r.ok)throw 0; f.reset(); show('¡Gracias! Te respondo a la brevedad.',true);})
-  .catch(()=>show('No se pudo enviar. Escribime a hola@lusanpro.com.ar o por WhatsApp.',false))
+  .catch(()=>show('No se pudo enviar. Escribime a hernan@lusanpro.com.ar o por WhatsApp.',false))
   .finally(()=>{btn.disabled=false;});
 });
 render();
