@@ -1,3 +1,4 @@
 User-agent: *
+Disallow: /redes/
 Allow: /
 Sitemap: https://lusanpro.com.ar/sitemap.xml
